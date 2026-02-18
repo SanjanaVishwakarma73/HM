@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>HappyMeals - Cart</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar">
+    <div class="logo">🍔 HappyMeals</div>
+    <div class="nav-links">
+      <a href="/">Home</a>
+      <a href="/menu">Menu</a>
+      <a href="/cart">Cart 🛒</a>
+      <a href="/contact">Contact</a>
+    </div>
+  </nav>
+
+  <!-- CART HEADER -->
+  <section class="menu-header">
+    <h1>Your Cart 🛒</h1>
+    <p>Review your selected meals</p>
+  </section>
+
+  <!-- CART MAIN -->
+  <section class="cart-container">
+    
+    <!-- LEFT: Cart Items -->
+    <div id="cart-items" class="cart-items"></div>
+
+    <!-- RIGHT: SUMMARY BOX -->
+    <div class="cart-summary-box">
+      <h2>Order Summary</h2>
+      <p id="total-items">Items: 0</p>
+      <h3 id="total-price">Total: ₹0</h3>
+
+      <!-- 🔥 Updated Button (Direct Checkout) -->
+      <button class="checkout-btn" onclick="placeOrder()">Place Order 🍽️</button>
+      
+      <button class="clear-btn" onclick="clearCart()">Clear Cart</button>
+    </div>
+
+  </section>
+
+  <script src="cart.js"></script>
+</body>
+</html>

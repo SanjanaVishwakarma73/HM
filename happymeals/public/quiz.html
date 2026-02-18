@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>HappyMeals - Free Meal Quiz 🍔</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar">
+    <div class="logo">🍔 HappyMeals</div>
+    <div class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="menu.html">Menu</a>
+      <a href="cart.html">Cart 🛒 (<span id="cart-count">0</span>)</a>
+      <a href="quiz.html" class="quiz-link">Free Meal Quiz 🎁</a>
+    </div>
+  </nav>
+
+  <div class="quiz-container">
+    <h1>🎁 Sunday Free Meal Contest</h1>
+    <p>Answer 5 questions & win a FREE meal!</p>
+
+    <form id="quiz-form">
+      <div class="question">
+        <p>1. Which food is most popular?</p>
+        <label><input type="radio" name="q1" value="Pizza"> Pizza</label>
+        <label><input type="radio" name="q1" value="Burger"> Burger</label>
+        <label><input type="radio" name="q1" value="Pasta"> Pasta</label>
+      </div>
+
+      <div class="question">
+        <p>2. HappyMeals mainly provides?</p>
+        <label><input type="radio" name="q2" value="Fast Food"> Fast Food</label>
+        <label><input type="radio" name="q2" value="Clothes"> Clothes</label>
+        <label><input type="radio" name="q2" value="Books"> Books</label>
+      </div>
+
+      <div class="question">
+        <p>3. Which day is Free Meal Contest?</p>
+        <label><input type="radio" name="q3" value="Sunday"> Sunday</label>
+        <label><input type="radio" name="q3" value="Monday"> Monday</label>
+        <label><input type="radio" name="q3" value="Friday"> Friday</label>
+      </div>
+
+      <div class="question">
+        <p>4. Which emoji represents food?</p>
+        <label><input type="radio" name="q4" value="🍔"> 🍔</label>
+        <label><input type="radio" name="q4" value="🚗"> 🚗</label>
+        <label><input type="radio" name="q4" value="📱"> 📱</label>
+      </div>
+
+      <div class="question">
+        <p>5. What do you win?</p>
+        <label><input type="radio" name="q5" value="Free Meal"> Free Meal</label>
+        <label><input type="radio" name="q5" value="Shoes"> Shoes</label>
+        <label><input type="radio" name="q5" value="Laptop"> Laptop</label>
+      </div>
+
+      <button type="submit" class="submit-btn">Submit Quiz 🚀</button>
+    </form>
+
+    <div id="result"></div>
+  </div>
+
+  <script src="quiz.js"></script>
+</body>
+</html>

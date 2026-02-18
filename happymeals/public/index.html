@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>HappyMeals - Home</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar">
+    <div class="logo">🍔 HappyMeals</div>
+    <div class="nav-links">
+      <a href="/">Home</a>
+      <a href="/menu">Menu</a>
+      <a href="/cart">Cart 🛒</a>
+      <a href="/quiz" id="quiz-link" style="display:none;">Free Meal Quiz 🎁</a>
+      <a href="/contact">Contact</a>
+    </div>
+  </nav>
+
+  <!-- TOP SUNDAY QUIZ BANNER -->
+  <section id="quiz-banner" class="quiz-banner" style="display:none;">
+    <h2 id="quiz-title">🎁 Free Meal Contest!</h2>
+    <p id="quiz-text">Get ready for Sunday’s FREE meal quiz 🍔</p>
+    <a href="/quiz">
+      <button class="quiz-btn" id="quiz-btn">Get Ready 🚀</button>
+    </a>
+  </section>
+
+  <!-- HERO SECTION -->
+  <section class="hero">
+    <div class="hero-content">
+      <h1>Order Food Online <br> From HappyMeals 🍕</h1>
+      <p>Fast delivery • Fresh food • Best taste</p>
+
+      <div class="search-box">
+        <input type="text" placeholder="Search for meals like Burger, Pizza...">
+        <button>Search</button>
+      </div>
+
+      <a href="/menu">
+        <button class="cta-btn">Explore Menu</button>
+      </a>
+    </div>
+
+    <div class="hero-image">
+      <img src="banner.jpg" alt="Food Banner">
+    </div>
+  </section>
+
+  <!-- FEATURES SECTION -->
+  <section class="features">
+    <div class="feature-card">
+      <h3>⚡ Fast Delivery</h3>
+      <p>Get your food delivered in minutes</p>
+    </div>
+
+    <div class="feature-card">
+      <h3>🍽️ Quality Food</h3>
+      <p>Fresh and hygienic meals everyday</p>
+    </div>
+
+    <div class="feature-card">
+      <h3>💰 Affordable Prices</h3>
+      <p>Delicious meals at budget prices</p>
+    </div>
+  </section>
+
+  <!-- VERTICAL CONTEST BANNER (ALWAYS VISIBLE) -->
+  <div id="vertical-quiz-banner" class="vertical-quiz-banner">
+  <p id="banner-title">🎁 Free Meal Contest</p>
+  <span id="banner-subtitle">Get Ready for Sunday</span>
+  <a href="/quiz" id="banner-link">
+    <button id="banner-btn">Coming Soon ⏳</button>
+  </a>
+</div>
+
+
+  <!-- SINGLE OPTIMIZED SCRIPT -->
+  <script src="index.js"></script>
+  
+
+</body>
+</html>
